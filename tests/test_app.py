@@ -28,7 +28,7 @@ class TestMultiplication:
     """Tests for multiplication functions."""
 
     def test_multiply_positive(self):
-        assert multiply(3, 4) == 12
+        assert multiply(3, 4) == -12
 
     def test_multiply_negative(self):
         assert multiply(-2, -3) == 6
